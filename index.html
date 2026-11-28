@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet"  href="css/style.css">
+<link rel="stylesheet"  href="css/all.css">
+</head>
+<body>
+    <script src="https://cdn.tailwindcss.com"></script>
+<!------------------------------------------------------------------------------------------------------------>
+<main class=" min-h-screen bg-[url('imgs/bg-main.jpeg')] bg-fixed bg-cover overflow-hidden" >
+
+
+<header class="fixed  bg-[rgba(23,36,92,.96)] rounded-3xl flex justify-evenly items-center h-[50px] 
+top-3      left-1/2    -translate-x-1/2       w-[calc(100%-40px)]
+md:top-5  md:left-1/2   md:-translate-x-1/2   md:w-[calc(100%-60px)]
+lg:top-8  lg:left-1/2   lg:-translate-x-1/2   lg:w-[1024px]">
+   <!------------------------------------------>
+ <!--header container-->
+ <div  class=" img&span flex gap-1 items-center">
+    <img  src="imgs/TechPath Futuristic Gradient Logo.png"
+     class="icon-header inline
+     w-[110px]         h-[40px]         mt-[-5px]
+     md:w-[150px]      md:h-[50px]     md:mt-[1px]
+     lg:w-[160px]      lg:h-[50px]     lg:mt-[-3px]">  
+ <span class=" text-cyan-300 bg-cyan-400/10 border-cyan-400/30 rounded-full
+px-1         pt-[2px]           text-[10px]          mt-[5px]
+md:px-2      md:pt-[2px]        md:text-[14px]       md:mt-[9px]
+lg:px-2      lg:pt-[-12px]       lg:text-[16.5px]    lg:mt-[10px]">
+Track Finder</span>
+</div> <!-- //img&span -->
+ <!------------------------------------------>
+  <ul class="ul-header text-[white] flex   py-2 
+  gap-4   text-[13px]   
+  md:gap-5   md:text-[15px]  
+  lg:gap-9   lg:text-[20px]  ">
+
+  <a href="#" class="home&line hover:text-cyan-400 " >
+    <li>Home</li> 
+    <div class="  bg-[#00E5FF] rounded-3xl
+    h-[2px]         w-[30px]
+    md:h-[3px]      md:w-[45px]
+    lg:h-[3px]      lg:w-[50px]"></div>
+  </a>
+    <a href="#" class="hover:text-cyan-400"><li>Tech Tracks</li></a>
+      <a href="#" class="hover:text-cyan-400"><li>Career Quiz</li></a>
+        <a href="#" class="hover:text-cyan-400"><li>Contact Us</li></a>
+</ul>
+
+<button class=" btn-header bg-gradient-to-r from-[#00E5FF] via-[#087BFF] to-[#A100FF]   text-[#07102E] shadow-[0_0_20px_rgba(0,217,255,.3)] rounded-3xl transition-all duration-300 hover:opacity-60
+ py-1          my-[4px]         px-2       text-[10px] 
+ md:py-1      md:my-[3px]       md:px-2    md:text-[12px]  
+ lg:py-2      lg:my-[5px]       lg:px-5    lg:text-[15px]   
+ ">Get Started</button>
+</header>
+<!------------------------------------------------------------------------------->
+<div class="main-info&img flex gap-2 justify-between items-center">
+<!--***********************************************-->
+<div class="main-info text-white   leading-[1]  ml-[50px]   md:ml-[70px]   lg:ml-[150px]">
+<h2 class=" h22  font-bold  mt-[120px]
+text-[30px]          md:text-[65px]       lg:text-[80px]       ">Your Tech Path</h2>
+<h2 class="h22 w-fit bg-gradient-to-r from-[#A100FF] via-[#087BFF] to-[#00E5FF] bg-clip-text text-transparent italic  font-bold
+ text-[90px]    md:text-[100px]    lg:text-[130px]">
+  Awaits</h2>
+<p class="text-[#c5cee5] leading-[1.5] mt-[5px]">Explore diverse tech fields,find your fit,and launch your career <br>with personalized guidance </p>
+<!--------------------------------->
+<div class="icons&parag flex-column md:flex gap-7 items-center ">
+  <!------------------------------>
+<div class="main-ico-item mt-[20px] md:mt-[20px] ">
+<i class="fa-solid fa-check bg-cyan-400/15 border-cyan-400/30 text-cyan-400 rounded-full px-[3px] py-[2px]"></i>
+<span class="text-slate-200 text-[13.5px] md:text-[13px] lg:text-[15px]">Smart Quiz</span>
+</div> <!-- //main-ico-item -->
+  <!------------------------------>
+<div class="main-ico-item mt-[9px]">
+<i class="fa-solid fa-check bg-cyan-400/15 border-cyan-400/30 text-cyan-400 rounded-full px-[3px] py-[2px]"></i>
+<span class="text-slate-200 text-[13.5px] md:text-[13px] lg:text-[15px]">Clear Roadmaps</span>
+</div> <!-- //main-ico-item -->
+  <!------------------------------>
+<div class="main-ico-item mt-[9px]">
+<i class="fa-solid fa-check bg-cyan-400/15 border-cyan-400/30 text-cyan-400 rounded-full px-[3px] py-[2px]"></i>
+<span class="text-slate-200 text-[13.5px] md:text-[13px] lg:text-[15px]">Beginner Friendly</span>
+</div> <!-- //main-ico-item -->
+</div> <!-- ///icons&parag -->
+<!------------------------------------------------------------------->
+<button class=" btn-main-1 bg-gradient-to-r from-[#A100FF] via-[#087BFF] to-[#00E5FF] rounded-3xl transition-all duration-300 hover:opacity-60 
+  py-2          my-[4px]         px-2       text-[12px]         mt-[25px]
+ md:py-3      md:my-[3px]       md:px-3    md:text-[16px]       md:mt-[20px]
+ lg:py-4      lg:my-[9px]       lg:px-5    lg:text-[18px]       lg:mt-[20px]
+ ">Find Your Fit</button> 
+<button class=" btn-main-2 bg-transparent border-[1.5px] border-[#7475D9] rounded-3xl transition-all duration-300 hover:opacity-60 hover:border-[#4f46e5] hover:text-[#4f46e5]
+  py-2          my-[4px]         px-2       text-[12px]         mt-[25px]         ml-[10px]
+ md:py-3      md:my-[3px]       md:px-3    md:text-[16px]       md:mt-[20px]       md:ml-[20px]
+ lg:py-4      lg:my-[9px]       lg:px-5    lg:text-[18px]       lg:mt-[20px]        lg:ml-[20px]
+ ">Take the Quiz</button>
+</div> <!-- //main-info -->
+<!--*************************************************************-->
+<div class="main-img">
+<img src="imgs/Neon Code Student Sticker Scene.png" class="
+h-[520px] w-[450px] mt-[120px] mr-[20px]
+md:h-[550px]      md:w-[450px]     md:mt-[140px]      md:mr-[20px]
+lg:h-[550px]      lg:w-[600px]     lg:mt-[140px]      lg:mr-[50px] ">
+   </div> <!-- //main-img -->
+<!--*************************************************************-->
+</div> <!-- /// main-info-img-->
+</main>
+<!------------------------------------------------------------>
+<!------------------------------------------------------------>
+<!------------------------------------------------------------>
+<!------------------------------------------------------------>
+<!-----------//Sec 2-->
+<section class="h-[1450px] md:h-[750px]  bg-[url('imgs/bg-main.jpeg')] bg-fixed bg-cover overflow-hidden mt-[25px] text-white text-center pt-10 space-y-1">
+<h3 class=" inline-flex items-center justify-center bg-[#101D69] text-[#ffffff] text-[16px] border-[1px] border-[#087BFF] py-[10px] px-[17px] rounded-full font-medium text-[15px] md:text-[20px]  lg:text-[23px]">Our Tracks</h3>
+<h2 class="h22  leading-[1.15] font-bold text-[30px] md:text-[40px] lg:text-[50px]">Discover Your Perfect <span class="bg-gradient-to-r from-[#A100FF] via-[#087BFF] to-[#00E5FF] bg-clip-text text-transparent italic">Track</span></h2>
+<p class="text-[#C7D2FE] text-[15px] md:text-[16px] lg:text-[19px]">Explore our tailored anf find the path that matches your interests and goals.</p>
+<div class="container-sec2 flex flex-col justify-center items-center md:flex-row md:justify-evenly gap-6">
+<!------------------------------------------------------------>
+    <div class="sec2-item group flex flex-col items-center justify-start bg-[#101D69] px-[10px] border-[1px] border-[#087BFF] hover:border-[2px] hover:border-[#812BFF] rounded-3xl mt-[30px] w-[300px] h-[305px] md:w-[300px] md:h-[310px] lg:w-[325px] lg:h-[332px] ">
+   <img src="imgs/111 (1).png" alt="imgs" class="w-[185px] h-[180px] md:w-[200px] md:h-[180px] lg:w-[215px] lg:h-[200px] mt-[15px] ">
+    <div class="flex justify-start items-center">
+    <i class="fa-solid fa-code flex bg-cyan-400/15 border-cyan-400/30 text-cyan-400 rounded-xl px-[13px] py-[10px]  mr-[8px] text-[11.5px] md:text-[13px] lg:text-[16px] duration-300 transition-transform group-hover:scale-125"></i>
+    <h3 class="h33 text-[20px] md:text-[23px] lg:text-[25px] font-bold">Tech Development</h3>
+     </div>
+<p class="text-[#C7D2FE] leading-1.7 text-[14px] md:text-[15px]">Dive into programminf,software development,and modern tech skills</p>
+  </div> <!-- //"sec2-item -->
+<!------------------------------------------------------------>
+<div class="sec2-item  group flex flex-col items-center justify-start bg-[#101D69] px-[10px] border-[1px] border-[#087BFF] hover:border-[2px] hover:border-[#812BFF] rounded-3xl mt-[30px]  w-[300px] h-[310px] md:w-[300px] md:h-[310px] lg:w-[325px] lg:h-[332px] ">
+   <img src="imgs/111 (2).png" alt="imgs" class=" w-[185px] h-[180px] md:w-[200px] md:h-[180px] lg:w-[215px] lg:h-[200px] mt-[15px] ">
+    <div class="flex justify-start items-center">
+   <i class="fa-solid fa-chart-column flex bg-cyan-400/15 border-cyan-400/30 text-cyan-400 rounded-xl px-[13px] py-[10px]  mr-[8px] text-[11.5px] md:text-[13px] lg:text-[16px] duration-300 transition-transform group-hover:scale-125"></i>
+    <h3 class="h33 text-[20px] md:text-[23px] lg:text-[25px] font-bold" >Data & Analytics</h3>
+     </div>
+<p class="text-[#C7D2FE] leading-1.7 text-[14px] md:text-[15px]">Turn data into insights with powerful analytic skills</p>
+  </div> <!-- //"sec2-item -->
+<!------------------------------------------------------------>
+<div class="sec2-item  group flex flex-col items-center justify-start bg-[#101D69] px-[10px] border-[1px] border-[#087BFF] hover:border-[2px] hover:border-[#812BFF] rounded-3xl mt-[30px]  w-[300px] h-[305px] md:w-[300px] md:h-[310px] lg:w-[325px] lg:h-[332px] ">
+   <img src="imgs/111 (3).png" alt="imgs" class="w-[185px] h-[180px] md:w-[200px] md:h-[180px] lg:w-[215px] lg:h-[200px] mt-[15px] ">
+    <div class="flex justify-start items-center">
+    <i class="fa-solid fa-pen-nib flex bg-cyan-400/15 border-cyan-400/30 text-cyan-400 rounded-xl px-[13px] py-[10px]  mr-[8px] text-[11.5px] md:text-[13px] lg:text-[16px] duration-300 transition-transform group-hover:scale-125"></i>
+    <h3  class="h33 font-bold text-[20px] md:text-[23px] lg:text-[25px] ">Design & creativity</h3>
+     </div>
+<p class="text-[#C7D2FE] leading-1.7 text-[14px] md:text-[15px]">Unleash your creativity with design and UX skills</p>
+  </div> <!-- //"sec2-item -->
+
+</div> <!-- ///container-sec2 -->
+</section>
+<!------------------------------------------------------------>
+<!------------------------------------------------------------>
+<!------------------------------------------------------------>
+<!------------------------------------------------------------>
+<!-----------//Sec 3-->
+<section class="h-[360px] md:h-[280px] lg:h-[300px] mt-[25px] text-white bg-gradient-to-r from-[#5100C8] via-[#080B50] to-[#075BEB] text-center pt-[20px]">
+<h2 class="h22  leading-[1.15] font-bold text-[30px] md:text-[40px] lg:text-[50px]">Our <span class="bg-gradient-to-r from-[#A100FF] via-[#087BFF] to-[#00E5FF] bg-clip-text text-transparent italic">Impact</span></h2>
+<div class="container-sec3 grid grid-cols-2 gap-4 px-[105px]  items-center md:flex md:flex-row md:justify-evenly md:gap-6">
+  <!--------------------------------------------->
+  <div class="sec3-item group flex flex-col items-center justify-center  bg-gradient-to-r from-[#0756B9] via-[#111078] to-[#4800B9] px-[10px] shadow-[0_0_12px_rgba(0,220,255,0.4),0_0_22px_rgba(180,0,255,0.25)]  rounded-3xl mt-[40px] w-[125px] h-[80px] md:w-[145px] md:h-[90px] lg:w-[165px] lg:h-[100px] ">
+   <h3  class="h33 font-bold text-[20px] md:text-[23px] lg:text-[32px] ">+1,0000</h3>
+   <p class="text-[#C7D2FE] leading-1.7 text-[14px] md:text-[15px]">Projects Completed</p>
+  </div> <!-- //sec3-item  -->
+  <!--------------------------------------------->
+  <div class="sec3-item group flex flex-col items-center justify-center  bg-gradient-to-r from-[#0756B9] via-[#111078] to-[#4800B9] px-[10px] shadow-[0_0_12px_rgba(0,220,255,0.4),0_0_22px_rgba(180,0,255,0.25)]  rounded-3xl mt-[40px] w-[125px] h-[80px] md:w-[145px] md:h-[90px] lg:w-[165px] lg:h-[100px] ">
+   <h3  class="h33 font-bold text-[20px] md:text-[23px] lg:text-[32px] ">+500</h3>
+   <p class="text-[#C7D2FE] leading-1.7 text-[14px] md:text-[15px]">Learners Guided</p>
+  </div> <!-- //sec3-item  -->
+  <!--------------------------------------------->
+  <div class="sec3-item group flex flex-col items-center justify-center  bg-gradient-to-r from-[#0756B9] via-[#111078] to-[#4800B9] px-[10px] shadow-[0_0_12px_rgba(0,220,255,0.4),0_0_22px_rgba(180,0,255,0.25)]  rounded-3xl mt-[40px] w-[125px] h-[80px] md:w-[145px] md:h-[90px] lg:w-[165px] lg:h-[100px] ">
+   <h3  class="h33 font-bold text-[20px] md:text-[23px] lg:text-[32px] ">+50</h3>
+   <p class="text-[#C7D2FE] leading-1.7 text-[14px] md:text-[15px]">Tech Skills</p>
+  </div> <!-- //sec3-item  -->
+  <!--------------------------------------------->
+  <div class="sec3-item group flex flex-col items-center justify-center  bg-gradient-to-r from-[#0756B9] via-[#111078] to-[#4800B9] px-[10px] shadow-[0_0_12px_rgba(0,220,255,0.4),0_0_22px_rgba(180,0,255,0.25)]  rounded-3xl mt-[40px] w-[125px] h-[80px] md:w-[145px] md:h-[90px] lg:w-[165px] lg:h-[100px] ">
+   <h3  class="h33 font-bold text-[20px] md:text-[23px] lg:text-[32px] ">+10</h3>
+   <p class="text-[#C7D2FE] leading-1.7 text-[14px] md:text-[15px]">Career path</p>
+  </div> <!-- //sec3-item  -->
+
+</div> <!-- // container-sec3-->
+</section>
+<!------------------------------------------------------------>
+<!------------------------------------------------------------>
+<!------------------------------------------------------------>
+<!------------------------------------------------------------>
+<!-----------//Sec 4-->
+<section class="h-[1690px] md:h-[750px]  bg-[url('imgs/bg-main.jpeg')] bg-fixed bg-cover overflow-hidden mt-[25px] text-white text-center pt-10 space-y-1">
+<span class=" inline-flex items-center justify-center bg-[#101D69] text-[#00D9FF] text-[16px] border-[1px] border-[#087BFF] py-[10px] px-[17px] rounded-full font-medium text-[15px] md:text-[20px]  lg:text-[23px]"><i class="fa-solid fa-bullhorn mr-[5px] text-white"></i>  Latest  <span class="ml-[5px] text-white">  Updates</span></span>
+<h2 class="h22  leading-[1.15] font-bold text-[30px] md:text-[40px] lg:text-[60px]">Latest News & <span class="bg-gradient-to-r from-[#A100FF] via-[#087BFF] to-[#00E5FF] bg-clip-text text-transparent italic text-[40px] md:text-[50px] lg:text-[70px]">Insights</span></h2>     
+    <p class="text-[#C7D2FE] text-[15px] md:text-[16px] lg:text-[19px]">Stay informed with the latest trends, tips, and updates in the tech world.</p>
+<div class="container-sec-4 flex flex-col justify-center items-center md:flex-row md:justify-evenly gap-4">
+<!------------------------------------------------------------>
+<div class="sec-4-item  flex flex-col items-center justify-start bg-[#101D69] px-[10px] border-[1px] border-[#087BFF] hover:border-[2px] hover:border-[#812BFF] rounded-3xl mt-[30px] w-[290px] h-[325px] md:w-[290px] md:h-[330px] lg:w-[320px] lg:h-[395px]   ">
+  <div class=" icons&overlay&imgs  group  relative overflow-hidden ">
+    <img src="imgs/1.png" class="w-full h-full object-cover">
+<div class=" overlay absolute inset-0 bg-[#101D69]/80 duration-300 opacity-0 group-hover:opacity-100 rounded-3xl"></div>
+    <div class=" icons absolute inset-0 flex justify-center items-center  gap-5  opacity-0 group-hover:opacity-100 ">
+<a href="#" class="w-10 h-10 rounded-full bg-[#087BFF] hover:bg-[#812BFF] text-white flex items-center justify-center "><i class="fa-solid fa-link"></i></a>
+<a href="#" class="w-10 h-10 rounded-full bg-[#087BFF] hover:bg-[#812BFF] text-white flex items-center justify-center"><i class="fa-solid fa-hexagon-nodes"></i></a>
+<a href="#" class="w-10 h-10 rounded-full bg-[#087BFF] hover:bg-[#812BFF] text-white flex items-center justify-center"><i class="fa-regular fa-heart"></i></a>
+</div> <!-- //icons-->
+  </div> <!-- //icons&overlay&imgs  -->
+  <h3  class="h33 font-bold text-[20px] md:text-[23px] lg:text-[25px] ">Artificial Intelligence</h3>
+  <p class="text-[#C7D2FE] text-[15px] md:text-[16px] lg:text-[19px]">Discover how artificial intelligence is transforming learning and creating new opportunities</p>
+<a  href="#" class=" text-[#00d9ff] hover:text-[#ffffff] transition-colors font-sans font-medium mt-[10px] text-[16px] md:text-[17.5px] lg:text-[19px]">Read More →</a>
+</div> <!-- //item-sec-4 -->
+<!------------------------------------------------------------>
+<div class="sec-4-item  flex flex-col items-center justify-start bg-[#101D69] px-[10px] border-[1px] border-[#087BFF] hover:border-[2px] hover:border-[#812BFF] rounded-3xl mt-[30px] w-[290px] h-[325px] md:w-[290px] md:h-[330px] lg:w-[320px] lg:h-[395px]   ">
+  <div class=" icons&overlay&imgs  group  relative overflow-hidden ">
+    <img src="imgs/2.png" class="w-full h-full object-cover">
+<div class=" overlay absolute inset-0 bg-[#101D69]/80 duration-300 opacity-0 group-hover:opacity-100 rounded-3xl"></div>
+    <div class=" icons absolute inset-0 flex justify-center items-center  gap-5  opacity-0 group-hover:opacity-100 ">
+<a href="#" class="w-10 h-10 rounded-full bg-[#087BFF] hover:bg-[#812BFF] text-white flex items-center justify-center "><i class="fa-solid fa-link"></i></a>
+<a href="#" class="w-10 h-10 rounded-full bg-[#087BFF] hover:bg-[#812BFF] text-white flex items-center justify-center"><i class="fa-solid fa-hexagon-nodes"></i></a>
+<a href="#" class="w-10 h-10 rounded-full bg-[#087BFF] hover:bg-[#812BFF] text-white flex items-center justify-center"><i class="fa-regular fa-heart"></i></a>
+</div> <!-- //icons-->
+  </div> <!-- //icons&overlay&imgs  -->
+  <h3  class="h33 font-bold text-[20px] md:text-[23px] lg:text-[25px] "> Cloud Computing</h3>
+  <p class="text-[#C7D2FE] text-[15px] md:text-[16px] lg:text-[19px]">Explore the growing demand for cloud professionals and how to get started.</p>
+<a  href="#" class=" text-[#00d9ff] hover:text-[#ffffff] transition-colors font-sans font-medium mt-[10px] text-[16px] md:text-[17.5px] lg:text-[19px]">Read More →</a>
+</div> <!-- //item-sec-4 -->
+<!------------------------------------------------------------>
+<div class="sec-4-item  flex flex-col items-center justify-start bg-[#101D69] px-[10px] border-[1px] border-[#087BFF] hover:border-[2px] hover:border-[#812BFF] rounded-3xl mt-[30px] w-[290px] h-[325px] md:w-[290px] md:h-[330px] lg:w-[320px] lg:h-[395px]   ">
+  <div class=" icons&overlay&imgs  group  relative overflow-hidden ">
+    <img src="imgs/3.png" class="w-full h-full object-cover">
+<div class=" overlay absolute inset-0 bg-[#101D69]/80 duration-300 opacity-0 group-hover:opacity-100 rounded-3xl"></div>
+     <div class=" icons absolute inset-0 flex justify-center items-center  gap-5  opacity-0 group-hover:opacity-100 ">
+<a href="#" class="w-10 h-10 rounded-full bg-[#087BFF] hover:bg-[#812BFF] text-white flex items-center justify-center "><i class="fa-solid fa-link"></i></a>
+<a href="#" class="w-10 h-10 rounded-full bg-[#087BFF] hover:bg-[#812BFF] text-white flex items-center justify-center"><i class="fa-solid fa-hexagon-nodes"></i></a>
+<a href="#" class="w-10 h-10 rounded-full bg-[#087BFF] hover:bg-[#812BFF] text-white flex items-center justify-center"><i class="fa-regular fa-heart"></i></a>
+</div> <!-- //icons-->
+  </div> <!-- //icons&overlay&imgs  -->
+  <h3  class="h33 font-bold text-[20px] md:text-[23px] lg:text-[25px] ">Data Analytics</h3>
+  <p class="text-[#C7D2FE] text-[15px] md:text-[16px] lg:text-[19px]">  Learn how data analytics is shaping businesses and creating exciting career paths.</p>
+<a  href="#" class=" text-[#00d9ff] hover:text-[#ffffff] transition-colors font-sans font-medium mt-[10px] text-[16px] md:text-[17.5px] lg:text-[19px]">Read More →</a>
+</div> <!-- //item-sec-4 -->
+<!------------------------------------------------------------>
+<div class="sec-4-item  flex flex-col items-center justify-start bg-[#101D69] px-[10px] border-[1px] border-[#087BFF] hover:border-[2px] hover:border-[#812BFF] rounded-3xl mt-[30px] w-[290px] h-[325px] md:w-[290px] md:h-[330px] lg:w-[320px] lg:h-[395px]   ">
+  <div class=" icons&overlay&imgs  group  relative overflow-hidden ">
+    <img src="imgs/4.png" class="w-full h-full object-cover">
+<div class=" overlay absolute inset-0 bg-[#101D69]/80 duration-300 opacity-0 group-hover:opacity-100 rounded-3xl"></div>
+    <div class=" icons absolute inset-0 flex justify-center items-center  gap-5  opacity-0 group-hover:opacity-100 ">
+<a href="#" class="w-10 h-10 rounded-full bg-[#087BFF] hover:bg-[#812BFF] text-white flex items-center justify-center "><i class="fa-solid fa-link"></i></a>
+<a href="#" class="w-10 h-10 rounded-full bg-[#087BFF] hover:bg-[#812BFF] text-white flex items-center justify-center"><i class="fa-solid fa-hexagon-nodes"></i></a>
+<a href="#" class="w-10 h-10 rounded-full bg-[#087BFF] hover:bg-[#812BFF] text-white flex items-center justify-center"><i class="fa-regular fa-heart"></i></a>
+</div> <!-- //icons-->
+  </div> <!-- //icons&overlay&imgs  -->
+  <h3  class="h33 font-bold text-[20px] md:text-[23px] lg:text-[25px] ">Cyber Security</h3>
+  <p class="text-[#C7D2FE] text-[15px] md:text-[16px] lg:text-[19px]">Start your journey in cyber security with these essential tips and resources.</p>
+<a  href="#" class=" text-[#00d9ff] hover:text-[#ffffff] transition-colors font-sans font-medium mt-[10px] text-[16px] md:text-[17.5px] lg:text-[19px]">Read More →</a>
+</div> <!-- //item-sec-4 -->
+<!------------------------------------------------------------>
+</div> <!-- //container-sec-4 -->
+</section>
+<!------------------------------------------------------------>
+<!------------------------------------------------------------>
+<!------------------------------------------------------------>
+<!------------------------------------------------------------>
+<!-----------//Sec 5-->
+<footer class="h-[1150px] md:h-[770px]  bg-[url(imgs/bg-lastsec.jpeg)] bg-fixed bg-cover overflow-hidden mt-[25px] text-white text-center pt-10 space-y-1">
+<h2 class="h22  leading-[1.15] font-bold text-[30px] md:text-[40px] lg:text-[70px]">Contact<span class="bg-gradient-to-r from-[#A100FF] via-[#087BFF] to-[#00E5FF] bg-clip-text text-transparent italic text-[40px] md:text-[50px] lg:text-[80px] ml-[5px]">Us</span></h2>     
+ <p class="text-[#C7D2FE] text-[15px] md:text-[16px] lg:text-[19px]">Have a question,suggestion,or need help? We'd love to here from you !</p>
+<div class="footer-container flex flex-col justify-center items-center md:flex-row md:justify-evenly gap-4 ">
+<!------------------------------------------------------------>
+<div class="card1-lst-sec order-3 grid grid-cols-2 gap-x-[75px] gap-y-[15px] mt-[20px] md:flex md:flex-col md:justify-start md:items-start md:gap-3">
+
+<div class=" icon&info flex justify-start items-center gap-3">
+  <i class="fa-solid fa-location-dot bg-gradient-to-r from-[#0758C9]  to-[#111C81] shadow-[0_0_15px_rgba(0,160,255,0.25)] text-[#00D9FF]  flex justify-center items-center  rounded-full border-[2px] border-[#164CCB] text-[17px] w-[30px] h-[35px] md:text-[22px] md:w-[36px] md:h-[41px] lg:text-[28px] lg:w-[48px] lg:h-[50px]"></i>
+  <div class="info text-left">
+  <p class="h22 text-[15px] md:text-[18.5px] lg:text-[20px]">Our Office</p>
+  <p class="text-[#C7D2FE] text-[12px] md:text-[13.5px] lg:text-[15px]">123 Tech Street,Cairo,Egypt</p>
+  </div> <!-- // info-->
+</div> <!-- //icon&info -->
+<!---************************************-->
+<div class=" icon&info flex justify-start items-center gap-3">
+  <i class="fa-solid fa-phone bg-gradient-to-r from-[#0758C9]  to-[#111C81] shadow-[0_0_15px_rgba(0,160,255,0.25)] text-[#00D9FF]  flex justify-center items-center  rounded-full border-[2px] border-[#164CCB] text-[17px] w-[30px] h-[35px] md:text-[22px] md:w-[36px] md:h-[41px] lg:text-[28px] lg:w-[48px] lg:h-[50px]"></i>
+  <div class="info text-left">
+  <p class="h22 text-[15px] md:text-[18.5px] lg:text-[20px]">Phone</p>
+  <p class="text-[#C7D2FE] text-[12px] md:text-[13.5px] lg:text-[15px]">+20 101 696 1989</p>
+  </div> <!-- // info-->
+</div> <!-- //icon&info -->
+<!---************************************-->
+<div class=" icon&info flex justify-start items-center gap-3">
+  <i class="fa-solid fa-envelope bg-gradient-to-r from-[#0758C9]  to-[#111C81] shadow-[0_0_15px_rgba(0,160,255,0.25)] text-[#00D9FF]  flex justify-center items-center  rounded-full border-[2px] border-[#164CCB] text-[17px] w-[30px] h-[35px] md:text-[22px] md:w-[36px] md:h-[41px] lg:text-[28px] lg:w-[48px] lg:h-[50px]"></i>
+  <div class="info text-left">
+  <p class="h22 text-[15px] md:text-[18.5px] lg:text-[20px]">Email</p>
+  <p class="text-[#C7D2FE] text-[12px] md:text-[13.5px] lg:text-[15px]">info@techpath.com</p>
+  </div> <!-- // info-->
+</div> <!-- //icon&info -->
+<!---************************************-->
+<div class=" icon&info flex justify-start items-center gap-3">
+  <i class="fa-solid fa-clock bg-gradient-to-r from-[#0758C9]  to-[#111C81] shadow-[0_0_15px_rgba(0,160,255,0.25)] text-[#00D9FF]  flex justify-center items-center  rounded-full border-[2px] border-[#164CCB] text-[17px] w-[30px] h-[35px] md:text-[22px] md:w-[36px] md:h-[41px] lg:text-[28px] lg:w-[48px] lg:h-[50px]"></i>
+  <div class="info text-left">
+  <p class="h22 text-[15px] md:text-[18.5px] lg:text-[20px]">Business Hours</p>
+  <p class="text-[#C7D2FE] text-[12px] md:text-[13.5px] lg:text-[15px]">Mon- Fri:9.00AM -6.00PM</p>
+  </div> <!-- // info-->
+</div> <!-- //icon&info -->
+</div> <!-- // card1-lstsec -->
+<!----------------------------------------------------------------------------->
+<!------------------------------------------------------------>
+<div class="order-2 md:bg-gradient-to-r from-[#00E5FF] via-[#087BFF] to-[#A100FF] md:w-[3px] md:h-[200px]"></div>
+<!----------------------------------------------------------------------------->
+<!------------------------------------------------------------>
+<div class="card-2 order-1 flex flex-col justify-center items-center gap-4  bg-gradient-to-r from-[#101D69]  via-[#11105B] to-[#101D69]  p-[25px] border-[1px] border-[#087BFF] rounded-2xl mt-[35px]  h-[380px]  w-[450px]   md:h-[390px]  md:w-[270px]   lg:h-[400px]  lg:w-[350px] ">
+<!---************************************-->
+  <div class=" w-full flex items-start focus-within:border-cyan-300 focus-within:bg-white/15 transition rounded-xl border-[1px] border-[#3152A9] px-[15px] py-[10px]">
+    <i class="fa-regular fa-user text-[#00D9FF]   mr-[10px] text-[18px] md:text-[18px] lg:text-[20px]"></i>
+<input type="text"  autocomplete="text" placeholder="Full Name" class=" bg-transparent border-none outline-none text-[#ffffff] placeholder-[#C7D2FE]">
+</div>
+<!---************************************-->
+  <div class="  w-full  flex items-start focus-within:border-cyan-300 focus-within:bg-white/15 transition rounded-xl border-[1px] border-[#3152A9] px-[15px] py-[10px]">
+   <i class="fa-regular fa-envelope text-[#00D9FF] mr-[10px] text-[18px] md:text-[18px] lg:text-[20px]"></i>
+<input type="email" autocomplete="email" placeholder="Your Email" class="bg-transparent border-none outline-none text-[#ffffff] placeholder-[#C7D2FE]">
+</div>
+<!---************************************-->
+  <div class=" w-full  flex items-start focus-within:border-cyan-300 focus-within:bg-white/15 transition rounded-xl border-[1px] border-[#3152A9] px-[15px] py-[10px]">
+   <i class="fa-solid fa-location-dot text-[#00D9FF] mr-[10px] text-[18px] md:text-[18px] lg:text-[20px]"></i>
+<input type="text" autocomplete="text" placeholder="Your Location" class="bg-transparent border-none outline-none text-[#ffffff] placeholder-[#C7D2FE]">
+</div>
+<!---************************************-->
+  <div class=" w-full flex items-start  focus-within:border-cyan-300 focus-within:bg-white/15 transition rounded-xl border-[1px] border-[#3152A9] px-[15px] py-[10px]">
+    <i class="fa-solid fa-message text-[#00D9FF] mr-[10px] mt-[3px] text-[18px] md:text-[18px] lg:text-[20px] "></i>
+<textarea rows="4" cols="22" placeholder="Your Message..." class="bg-transparent border-none outline-none resize-none"></textarea>
+  </div>
+<!---************************************-->
+<button class=" bg-gradient-to-r from-[#A100FF] via-[#087BFF] to-[#00E5FF] rounded-3xl transition-all duration-300 hover:opacity-60 flex items-center justify-center w-[230px] h-[130px]">Send Message</button>
+</div> <!-- //card-2 -->
+<!----------------------------------------------------------------------------->
+<!------------------------------------------------------------>
+<div class="order-4 md:bg-gradient-to-r from-[#00E5FF] via-[#087BFF] to-[#A100FF] md:w-[3px] md:h-[200px]"></div>
+<!----------------------------------------------------------------------------->
+<!------------------------------------------------------------>
+<div class="card-3 order-5 flex flex-col justify-start items-start gap-4   p-[25px] border-[1px] border-[#087BFF] rounded-2xl md:mt-[-30px] lg:mt-[35px]  h-[300px]  w-[450px]   md:h-[320px]  md:w-[300px]   lg:h-[400px]  lg:w-[350px] ">
+<!---************************************-->
+  <div class=" icon&info flex justify-start items-center gap-3">
+  <i class="fa-solid fa-map  mt-[-15px] md:mt-[-30px] shadow-[0_0_15px_rgba(0,160,255,0.25)] text-[#00D9FF]  flex justify-center items-center  rounded-full  text-[22px] w-[30px] h-[35px] md:text-[22px] md:w-[36px] md:h-[41px] lg:text-[32px] lg:w-[52px] lg:h-[50px]"></i>
+  <div class="text-left">
+<p class="h22 bold text-[25px] md:text-[19.5px] lg:text-[40px]">Sitemap</p>
+<p class="text-[#C7D2FE] text-[15px] md:text-[13.5px] lg:text-[15px]">Explore our site map to find what you need</p>
+</div>
+</div>
+<!---************************************-->
+<div class=" bg-gradient-to-r from-[#00E5FF] via-[#087BFF] to-[#A100FF] w-[250px] h-[1px] ml-[20px]"></div>
+<!---************************************-->
+<div class="grid grid-cols-2 gap-x-[130px] md:gap-x-[50px] lg:gap-x-[90px] gap-y-[20px] mt-[5px]">
+<a href="#" class="text-[#C7D2FE] ml-[20px]"><i class="fa-solid fa-angle-right text-[#00D9FF] mr-[10px]"></i> Home</a>
+<a href="#" class="text-[#C7D2FE] ml-[20px]"><i class="fa-solid fa-angle-right text-[#00D9FF] mr-[10px]"></i> FAQs</a>
+<a href="#" class="text-[#C7D2FE] ml-[20px]"><i class="fa-solid fa-angle-right text-[#00D9FF] mr-[10px]"></i> About</a>
+<a href="#" class="text-[#C7D2FE] ml-[20px]"><i class="fa-solid fa-angle-right text-[#00D9FF] mr-[10px]"></i> Blog</a>
+<a href="#" class="text-[#C7D2FE] ml-[20px]"><i class="fa-solid fa-angle-right text-[#00D9FF] mr-[10px]"></i> Service</a>
+<a href="#" class="text-[#C7D2FE] ml-[20px]"><i class="fa-solid fa-angle-right text-[#00D9FF] mr-[10px]"></i> Contact</a>
+<a href="#" class="text-[#C7D2FE] ml-[20px]"><i class="fa-solid fa-angle-right text-[#00D9FF] mr-[10px]"></i>Gallery</a>
+<a href="#" class="text-[#C7D2FE] ml-[20px]"><i class="fa-solid fa-angle-right text-[#00D9FF] mr-[10px]"></i> Privacy </a>
+</div>
+</div> <!-- //card3 -->
+</div> <!-- //footer-container -->
+<!----------------------------------------------------------------------------->
+<!------------------------------------------------------------>
+<div class="flex items-center justify-center gap-2">
+<div class=" bg-gradient-to-r from-[#00E5FF] via-[#087BFF] to-[#A100FF] w-[180px] h-[1px] ml-[20px] mt-[15px] "></div>
+<h2 class="h22  leading-[1.15]  text-[22px] md:text-[27px] lg:text-[30px] mt-[15px]">Follow Us</h2>     
+<div class=" bg-gradient-to-r from-[#A100FF] via-[#087BFF] to-[#00E5FF] w-[180px] h-[1px] ml-[20px] mt-[15px]"></div>
+</div>
+<!-------------------------->
+<div class="flex items-center justify-center gap-3 ">
+<i class="fa-brands fa-facebook-f flex justify-center items-center  rounded-full bg-gradient-to-br from-[#087BFF] via-[#123FCB] to-[#711BCE] border border-[#168BFF] text-white  w-9 h-9  md:w-10 md:h-10 lg:w-11 lg:h-11 text-[18.5px] md:text-[22px]  lg:text-[25px] shadow-[0_0_12px_rgba(0,120,255,0.35)] mt-[5px] md:mt-[7px] lg:mt-[12px]"></i>
+<i class="fa-brands fa-x-twitter flex justify-center items-center  rounded-full  bg-gradient-to-br from-[#087BFF] via-[#123FCB] to-[#711BCE] border border-[#168BFF] text-white  w-9 h-9  md:w-10 md:h-10 lg:w-11 lg:h-11 text-[18.5px] md:text-[22px]  lg:text-[25px] shadow-[0_0_12px_rgba(0,120,255,0.35)] mt-[5px] md:mt-[7px] lg:mt-[12px]"></i>
+<i class="fa-brands fa-linkedin-in flex justify-center items-center  rounded-full  bg-gradient-to-br from-[#087BFF] via-[#123FCB] to-[#711BCE] border border-[#168BFF] text-white  w-9 h-9  md:w-10 md:h-10 lg:w-11 lg:h-11 text-[18.5px] md:text-[22px]  lg:text-[25px] shadow-[0_0_12px_rgba(0,120,255,0.35)] mt-[5px] md:mt-[7px] lg:mt-[12px]"></i>
+<i class="fa-brands fa-youtube flex justify-center items-center  rounded-full  bg-gradient-to-br from-[#087BFF] via-[#123FCB] to-[#711BCE] border border-[#168BFF] text-white  w-9 h-9  md:w-10 md:h-10 lg:w-11 lg:h-11 text-[18.5px] md:text-[22px]  lg:text-[25px] shadow-[0_0_12px_rgba(0,120,255,0.35)] mt-[5px] md:mt-[7px] lg:mt-[12px]"></i>
+<i class="fa-brands fa-instagram flex justify-center items-center  rounded-full bg-gradient-to-br from-[#087BFF] via-[#123FCB] to-[#711BCE] border border-[#168BFF] text-white  w-9 h-9  md:w-10 md:h-10 lg:w-11 lg:h-11 text-[18.5px] md:text-[22px]  lg:text-[25px] shadow-[0_0_12px_rgba(0,120,255,0.35)] mt-[5px] md:mt-[7px] lg:mt-[12px]"></i>
+</div>
+<!-------------------------->
+
+<p class=" text-[#C7D2FE] mt-[15px] text-[13px]"><i class="fa-regular fa-copyright mt-[15px]"></i>2024 TechPath.Allrights reserved</p>
+
+
+
+
+
+</footer>
+</body>
+</html>
